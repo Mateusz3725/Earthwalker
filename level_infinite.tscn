@@ -1,0 +1,219 @@
+[gd_scene load_steps=25 format=3 uid="uid://c4h4qkcsswrd7"]
+
+[ext_resource type="Script" uid="uid://ba1hgb6mfgbqx" path="res://level_infinite.gd" id="1_nt3ke"]
+[ext_resource type="Texture2D" uid="uid://cyf5mt4qtqlow" path="res://Assets/1.png" id="2_juneq"]
+[ext_resource type="Texture2D" uid="uid://bxldve1eru6h" path="res://Assets/2.png" id="3_dho4d"]
+[ext_resource type="Texture2D" uid="uid://bxocfmjp1k3op" path="res://Assets/Idle.png" id="4_juneq"]
+[ext_resource type="Texture2D" uid="uid://us62s05l4epd" path="res://Assets/Walk.png" id="5_dho4d"]
+[ext_resource type="Texture2D" uid="uid://dnqsinxv71au6" path="res://Assets/CloudSpeach.png" id="6_lqupi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dho4d"]
+atlas = ExtResource("4_juneq")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2exw3"]
+atlas = ExtResource("4_juneq")
+region = Rect2(1024, 2048, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qqu6r"]
+atlas = ExtResource("4_juneq")
+region = Rect2(1024, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gmaco"]
+atlas = ExtResource("4_juneq")
+region = Rect2(2048, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v4h12"]
+atlas = ExtResource("4_juneq")
+region = Rect2(0, 2048, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0oqkj"]
+atlas = ExtResource("4_juneq")
+region = Rect2(0, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sudh4"]
+atlas = ExtResource("4_juneq")
+region = Rect2(2048, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqupi"]
+atlas = ExtResource("4_juneq")
+region = Rect2(1024, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0vmbc"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rs04o"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(1024, 2048, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ciwnw"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(0, 2048, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ucvog"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(2048, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xngmm"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(1024, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gf4r7"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(0, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8wo7"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(2048, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c0bax"]
+atlas = ExtResource("5_dho4d")
+region = Rect2(1024, 0, 1024, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qbt0s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dho4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2exw3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qqu6r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gmaco")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v4h12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0oqkj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sudh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqupi")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0vmbc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rs04o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ciwnw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ucvog")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xngmm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gf4r7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8wo7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c0bax")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 8.0
+}]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lqupi"]
+texture = ExtResource("6_lqupi")
+
+[node name="level_infinite" type="Node2D"]
+script = ExtResource("1_nt3ke")
+
+[node name="ground_1" type="Sprite2D" parent="."]
+texture = ExtResource("2_juneq")
+
+[node name="ground_2" type="Sprite2D" parent="."]
+position = Vector2(-1, 0)
+texture = ExtResource("3_dho4d")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.6, 0.6)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 10
+position = Vector2(0, 255)
+scale = Vector2(0.6, 0.6)
+sprite_frames = SubResource("SpriteFrames_qbt0s")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="DistanceLabel" type="Label" parent="CanvasLayer"]
+offset_top = 50.0
+offset_right = 1.0
+offset_bottom = 35.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+
+[node name="RemainedLabel" type="Label" parent="CanvasLayer"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -1.0
+offset_top = 50.0
+offset_bottom = 35.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+
+[node name="Button" type="Button" parent="CanvasLayer"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = 285.0
+offset_right = 64.0
+offset_bottom = -12.0
+grow_vertical = 0
+theme_override_colors/font_hover_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "MENU (SAVE)"
+
+[node name="CloudsPoints" type="Node2D" parent="."]
+
+[node name="Marker2D" type="Marker2D" parent="CloudsPoints"]
+position = Vector2(1199, -390)
+
+[node name="Marker2D2" type="Marker2D" parent="CloudsPoints"]
+position = Vector2(1108, -184)
+
+[node name="CloudsTimer" type="Timer" parent="."]
+wait_time = 7.0
+autostart = true
+
+[node name="CommentLabel" type="Label" parent="."]
+z_index = 10
+z_as_relative = false
+offset_left = -499.0
+offset_top = -298.0
+offset_right = 517.0
+offset_bottom = -10.0
+theme_override_colors/font_color = Color(0.10645, 0.0877683, 0.0224096, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxTexture_lqupi")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
+[connection signal="timeout" from="CloudsTimer" to="." method="_on_clouds_timer_timeout"]
